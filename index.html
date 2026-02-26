@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Chez Denis — Saveurs traditionnelles du Cameroun et du Sénégal à Yaoundé. Thiéboudienne, Yassa, Mafé et plus encore.">
+    <title>Chez Denis — Saveurs Traditionnelles du Cameroun</title>
+    <link rel="icon" type="image/png" href="Images/logo original.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="top-banner">
+        <div class="banner-content">
+            <span><i class="fas fa-clock"></i> La commande se fait un jour avant la livraison</span>
+        </div>
+    </div>
+
+
+
+    <header>
+        <div class="logo-container">
+            <img src="Images/logo original.png" alt="Logo Chez Denis" class="logo">
+            <h1>Chez Denis</h1>
+
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Nos Spécialités</a>
+                    <div class="dropdown-content">
+                        <a href="Boisson.html">Nos Boissons</a>
+                        <a href="Plats.html">Nos Plats</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="Menu principal">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <img src="Images/logo original.png" alt="Logo Chez Denis" class="hero-logo">
+            <h2>Bienvenue <span>Chez Denis</span></h2>
+            <p class="hero-subtitle">Découvrez la richesse de la cuisine sénégalaise authentique au cœur de Yaoundé !
+            </p>
+            <p class="hero-tagline">« Chaque plat est préparé avec passion, amour et des ingrédients frais »</p>
+            <div class="hero-buttons">
+                <button onclick="window.location.href='Plats.html'">
+                    <i class="fas fa-utensils"></i> Découvrir nos Plats
+                </button>
+                <a href="contact.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Nous Contacter
+                </a>
+            </div>
+        </section>
+
+        <!-- PHILOSOPHIE -->
+        <section class="intro">
+            <h3>Notre Philosophie</h3>
+            <p>Chez Denis, chaque plat est préparé avec passion, amour et des ingrédients frais.
+                Nous vous invitons à savourer les plats traditionnels du Sénégal dans un cadre chaleureux
+                au cœur de Yaoundé.</p>
+        </section>
+
+        <!-- SPÉCIALITÉS EN VEDETTE -->
+        <section class="featured-section">
+            <h3>Nos Spécialités en Vedette</h3>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <img src="Images/tchiep.jpg" alt="Thiéboudienne">
+                    <div class="card-content">
+                        <h4>Thiéboudienne</h4>
+                        <p>Le plat national du Sénégal — riz au poisson accompagné de légumes savoureux.</p>
+                        <span class="price">2 000 FCFA</span>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="Images/yassa.jpg" alt="Yassa Poulet">
+                    <div class="card-content">
+                        <h4>Yassa Poulet</h4>
+                        <p>Poulet mariné au citron et oignons caramélisés, servi avec du riz blanc.</p>
+                        <span class="price">3 000 FCFA</span>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="Images/mafé.webp" alt="Mafé">
+                    <div class="card-content">
+                        <h4>Mafé</h4>
+                        <p>Viande ou poulet mijoté dans une onctueuse sauce à l'arachide.</p>
+                        <span class="price">2 000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <!-- Colonne Marque -->
+            <div class="footer-brand">
+                <div class="footer-logo-wrapper">
+                    <img src="Images/logo original.png" alt="Logo Chez Denis" class="footer-logo">
+                    <span class="footer-brand-name">Chez Denis</span>
+                </div>
+                <p class="footer-description">
+                    Saveurs traditionnelles du Cameroun et du Sénégal.
+                    Chaque plat est préparé avec passion, amour et des ingrédients frais.
+                </p>
+                <div class="footer-social">
+                    <a href="https://wa.me/+237699095900" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Colonne Navigation -->
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="Plats.html">Nos Plats</a></li>
+                    <li><a href="Boisson.html">Nos Boissons</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne Horaires -->
+            <div class="footer-col">
+                <h4>Horaires</h4>
+                <ul>
+                    <li><a href="contact.html">Lundi – Vendredi : 9h - 19h</a></li>
+                    <li><a href="contact.html">Samedi : 9h - 17h</a></li>
+                    <li><a href="contact.html">Dimanche : Fermé</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne Contact -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Derrière Lycée bilingue Etoug-Ebe, Yaoundé</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+237792207775">+237 79 22 07 75</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+237699095900">+237 99 09 59 00</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:nsieniclairestyve@gmail.com">nsieniclairestyve@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 <span>Chez Denis</span> — Saveurs Traditionnelles du Cameroun. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
